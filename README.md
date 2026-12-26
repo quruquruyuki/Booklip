@@ -6,3 +6,6 @@
 - サーバー: Supabase Edge Function `book-clip`（quruquruyuki's Project）
 - 使うシークレット: ALLOWED_EMAIL / OPENAI_API_KEY / ANTHROPIC_API_KEY / NOTION_API_KEY
 - モデルは app_settings（app = book-clip）の `transcribe_model` / `tidy_model` で変えられる
+
+## 動き
+全アプリ共通の動き（https://quruquruyuki.github.io/motion/）を読み込んでいます。ボタンの押し心地、読み込み中の文字、一覧の出方などが自動でつきます。止めたいときは `<html data-motion="off">`。
